@@ -1,0 +1,7 @@
+Time=0 ns   | Reset=1 | Serial_In=0 | Parallel_Out=0000
+Time=10 ns  | Reset=0 | Serial_In=1 | Parallel_Out=0001
+Time=20 ns  | Reset=0 | Serial_In=0 | Parallel_Out=0010
+Time=30 ns  | Reset=0 | Serial_In=1 | Parallel_Out=0101
+Time=40 ns  | Reset=0 | Serial_In=1 | Parallel_Out=1011
+Time=50 ns  | Reset=0 | Serial_In=0 | Parallel_Out=0110
+Time=60 ns  | Reset=0 | Serial_In=0 | Parallel_Out=1100
